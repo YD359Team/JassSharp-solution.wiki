@@ -4,6 +4,7 @@
 
 **Русский**
 
+- [События и наблюдаемые коллекции](https://github.com/YD359Team/JassSharp-solution/wiki/RU-events)
 - [Начало работы](https://github.com/YD359Team/JassSharp-solution/wiki/RU-getting-started)
 - [JASS# — Wiki](https://github.com/YD359Team/JassSharp-solution/wiki/RU-index)
 - [Предложения по развитию языка: возможности Lua](https://github.com/YD359Team/JassSharp-solution/wiki/RU-language-design-proposals)
@@ -14,6 +15,7 @@
 
 **English**
 
+- [Events and observable collections](https://github.com/YD359Team/JassSharp-solution/wiki/EN-events)
 - [Getting started](https://github.com/YD359Team/JassSharp-solution/wiki/EN-getting-started)
 - [JASS# — Wiki](https://github.com/YD359Team/JassSharp-solution/wiki/EN-index)
 - [Language evolution proposals: Lua capabilities](https://github.com/YD359Team/JassSharp-solution/wiki/EN-language-design-proposals)
